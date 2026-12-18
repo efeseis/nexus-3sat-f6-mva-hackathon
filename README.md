@@ -154,5 +154,4 @@ External datasets and resources remain subject to their respective licenses, acc
 
 ---
 
-**TriNova.OS**  
-*Beyond binary.*
+
